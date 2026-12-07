@@ -1,0 +1,29 @@
+# AlphaFuel Pro Herb Guide
+
+> Independent herb background guide to AlphaFuel Pro, a men's vitality supplement; funded by affiliate commissions and not operated by the brand or a seller. Facts checked 7 December 2026.
+
+## Key facts
+- 60 capsules per bottle, sold as a 30-day supply.
+- No allergen statement is published.
+- Ordered from the vendor's page, with payment through BuyGoods.
+- Refunds need an RMA within 60 days and return within 14 days.
+- Our search turned up no trial of the complete AlphaFuel Pro formula.
+- Label lines (per serving): Stinging Nettle (Urtica dioica); Tongkat Ali (Eurycoma longifolia); Epimedium (Horny Goat Weed); Saw Palmetto (Serenoa repens); Wild Yam Root Extract; Boron; Sarsaparilla Root Extract
+- Prices per order page: 2-Bottle Formula Pack $64/bottle, total $128 (Small shipping charge), 6-Bottle Formula Pack $49/bottle, total $294 (Shipping included free (US)), 3-Bottle Formula Pack $59/bottle, total $177 (Shipping included free (US))
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://alphafuelpro-supplement.vercel.app/): overview and product information
+- [Benefits](https://alphafuelpro-supplement.vercel.app/#benefits)
+- [How It Works](https://alphafuelpro-supplement.vercel.app/#how-it-works)
+- [Ingredients](https://alphafuelpro-supplement.vercel.app/#ingredients)
+- [Pricing](https://alphafuelpro-supplement.vercel.app/#pricing)
+- [FAQ](https://alphafuelpro-supplement.vercel.app/#faqs)
+- [Sources](https://alphafuelpro-supplement.vercel.app/#sources): educational resources
+- [Privacy Policy](https://alphafuelpro-supplement.vercel.app/privacy-policy/)
+- [Terms of Use](https://alphafuelpro-supplement.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://alphafuelpro-supplement.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://alphafuelpro-supplement.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://alphafuelpro-supplement.vercel.app/shipping-policy/)
+- [Refund Policy](https://alphafuelpro-supplement.vercel.app/refund-policy/)
